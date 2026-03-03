@@ -25,7 +25,7 @@
     "qwik": "qwik"
   },
   "devDependencies": {
-    "@builder.io/qwik": "^1.2.3",
+    "@builder.io/qwik": "^1.19.1",
     "@builder.io/qwik-city": "^1.2.3",
     "@prisma/client": "4.16.1",
     "@types/eslint": "8.40.2",
